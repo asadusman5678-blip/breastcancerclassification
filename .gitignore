@@ -1,0 +1,11 @@
+
+# Executable and build files
+/Project1.exe
+/Project1.layout
+/Makefile.win
+*.o
+
+# Data files that should remain local
+/data/working.csv
+/data/pending.csv
+/data/history.csv
